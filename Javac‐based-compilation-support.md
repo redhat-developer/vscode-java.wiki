@@ -1,7 +1,7 @@
 As of version [1.36.0](https://github.com/redhat-developer/vscode-java/releases/tag/v1.36.0), vscode-java has **experimental** support for Javac-based compilation. Instead of compiling projects with Eclipse JDT's [ECJ](https://stackoverflow.com/a/3061680/753170) compiler, it uses `javac` while satisfying the underlying models that would have relied on ECJ. This means we continue to provide all features of the language server as before.
 
 ## Requirements
-- The `javac`-based compiler currently requires a JDK 23 be configured to start the language server. As a result, users should set `java.jdt.ls.java.home` to the folder containing the JDK 23 installation.
+- The `javac`-based compiler currently requires a JDK 24 be configured to start the language server. As a result, users should set `java.jdt.ls.java.home` to the folder containing the JDK 24 installation.
 - Set `java.jdt.ls.javac.enabled` to `on` (Default is `off`)
 
 You may be prompted to restart VS Code for the changes to take effect, but subsequent project imports will occur through `javac`.
